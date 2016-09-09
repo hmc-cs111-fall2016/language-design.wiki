@@ -8,4 +8,4 @@
 | **Team 6**  |              |                      | Team 9      |
 | **Team 7**  |              |                      | Team 1      |
 | **Team 8**  |              |                      | Team 2      |
-| **Team 9**  |  Woky Park   |                      | Team 3      |
+| **Team 9**  |  Woky Park   | Michael Sheely       | Team 3      |
