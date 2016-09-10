@@ -5,7 +5,7 @@
 | **Team 3**  | Anna Chung   | Sophia Sun           | Team 6      |
 | **Team 4**  | Samantha Andow | Tiffany Fong       | Team 7      |
 | **Team 5**  | Farhan Attamimi| Jon Finnell        | Team 8      |
-| **Team 6**  |              |                      | Team 9      |
+| **Team 6**  | Ross Wollman | Anthony Romm         | Team 9      |
 | **Team 7**  |              |                      | Team 1      |
 | **Team 8**  |              |                      | Team 2      |
 | **Team 9**  |  Woky Park   | Michael Sheely       | Team 3      |
