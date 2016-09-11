@@ -7,5 +7,5 @@
 | **Team 5**  | Farhan Attamimi| Jon Finnell        | Team 8      |
 | **Team 6**  | Ross Wollman | Anthony Romm         | Team 9      |
 | **Team 7**  | Julien Chien | Justin Chan          | Team 1      |
-| **Team 8**  |              |                      | Team 2      |
+| **Team 8**  | Linnea Nelson | Renata Paramastri   | Team 2      |
 | **Team 9**  |  Woky Park   | Michael Sheely       | Team 3      |
